@@ -208,6 +208,16 @@ Comparison made in November 2026 from public information; corrections are welcom
    SmartScreen may say *Windows protected your PC* because the installer is not signed yet: choose **More info → Run anyway**. You can check the file against the SHA-256 on the release page.
 2. On first start NDM asks whether to start with Windows and to capture browser downloads.
 
+### Verify your download
+
+| File | SHA-256 |
+| --- | --- |
+| `NDM-1.0.6-x64-Setup.exe` | `697c0f0728e9f6bd5816da118c2ba16ade6508e347eed9503cf50605c9173a18` |
+
+```powershell
+Get-FileHash .\NDM-1.0.6-x64-Setup.exe
+```
+
 ### Add the browser extension
 
 | Browser | Steps |
@@ -309,10 +319,10 @@ Released under the [MIT License](LICENSE).
 
 <table>
   <tr>
-    <td width="170" align="center" valign="middle">
+    <td width="270" align="center" valign="middle">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="docs/brand/devnetra-logo-white-text.svg">
-        <img src="docs/brand/devnetra-logo-dark-text.svg" alt="Devnetra Consultancy" width="140">
+        <source media="(prefers-color-scheme: dark)" srcset="docs/brand/devnetra-main-white.svg">
+        <img src="docs/brand/devnetra-main-black.svg" alt="Devnetra Consultancy" width="240">
       </picture>
     </td>
     <td valign="middle">
@@ -328,11 +338,6 @@ Released under the [MIT License](LICENSE).
 <table>
 <tr><th colspan="3" align="left"><br>Browser Extensions</th></tr>
 <tr>
-<td width="64" align="center"><a href="https://github.com/DevnetraConsultancy/Kshan"><img src="docs/logos/kshan.png" width="36" height="36" alt="Kshan logo"></a></td>
-<td width="190"><a href="https://github.com/DevnetraConsultancy/Kshan"><b>Kshan</b></a></td>
-<td width="584">Screenshots of any area or a whole page, in one click</td>
-</tr>
-<tr>
 <td width="64" align="center"><a href="https://github.com/DevnetraConsultancy/Sutra-Fast-Bookmark-Manager"><img src="docs/logos/sutra.png" width="36" height="36" alt="Sutra logo"></a></td>
 <td width="190"><a href="https://github.com/DevnetraConsultancy/Sutra-Fast-Bookmark-Manager"><b>Sutra</b></a></td>
 <td width="584">A fast, private new tab with your bookmarks in groups</td>
@@ -342,31 +347,21 @@ Released under the [MIT License](LICENSE).
 <td width="190"><a href="https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler"><b>Smriti</b></a></td>
 <td width="584">A private form filler: one click fills the whole form</td>
 </tr>
+<tr>
+<td width="64" align="center"><a href="https://github.com/DevnetraConsultancy/Kshan"><img src="docs/logos/kshan.png" width="36" height="36" alt="Kshan logo"></a></td>
+<td width="190"><a href="https://github.com/DevnetraConsultancy/Kshan"><b>Kshan</b></a></td>
+<td width="584">Screenshots of any area or a whole page, in one click</td>
+</tr>
+<tr>
+<td width="64" align="center"><a href="https://github.com/DevnetraConsultancy/Vismriti"><img src="docs/logos/vismriti.png" width="36" height="36" alt="Vismriti logo"></a></td>
+<td width="190"><a href="https://github.com/DevnetraConsultancy/Vismriti"><b>Vismriti</b></a></td>
+<td width="584">A cache cleaner that keeps you signed in</td>
+</tr>
 <tr><th colspan="3" align="left"><br>Learning and Exams</th></tr>
 <tr>
-<td width="64" align="center"><a href="https://devnetra-study.pages.dev/geography/"><img src="docs/logos/geoonline.png" width="36" height="36" alt="GeoOnline logo"></a></td>
-<td width="190"><a href="https://devnetra-study.pages.dev/geography/"><b>GeoOnline</b></a></td>
-<td width="584">A map atlas and quiz for UPSC</td>
-</tr>
-<tr>
-<td width="64" align="center"><a href="https://devnetra-study.pages.dev/polity"><img src="docs/logos/polity.png" width="36" height="36" alt="Polity Master logo"></a></td>
-<td width="190"><a href="https://devnetra-study.pages.dev/polity"><b>Polity&nbsp;Master</b></a></td>
-<td width="584">The whole Indian Polity syllabus, in Bengali</td>
-</tr>
-<tr>
-<td width="64" align="center"><a href="https://devnetra-study.pages.dev/math"><img src="docs/logos/math.png" width="36" height="36" alt="Math Champion logo"></a></td>
-<td width="190"><a href="https://devnetra-study.pages.dev/math"><b>Math&nbsp;Champion</b></a></td>
-<td width="584">Quantitative aptitude for SSC, with every step shown</td>
-</tr>
-<tr>
-<td width="64" align="center"><a href="https://devnetra-study.pages.dev/reasoning"><img src="docs/logos/reasoning.png" width="36" height="36" alt="Reasoning Master logo"></a></td>
-<td width="190"><a href="https://devnetra-study.pages.dev/reasoning"><b>Reasoning&nbsp;Master</b></a></td>
-<td width="584">Verbal and non-verbal reasoning, in Bengali</td>
-</tr>
-<tr>
-<td width="64" align="center"><a href="https://devnetra-study.pages.dev/static-gk"><img src="docs/logos/sgk.png" width="36" height="36" alt="Static GK logo"></a></td>
-<td width="190"><a href="https://devnetra-study.pages.dev/static-gk"><b>Static&nbsp;GK</b></a></td>
-<td width="584">Static GK to learn, revise and quiz, in Bengali</td>
+<td width="64" align="center"><a href="https://devnetra-study.pages.dev/"><img src="docs/logos/sentinel.png" width="36" height="36" alt="Sentinel logo"></a></td>
+<td width="190"><a href="https://devnetra-study.pages.dev/"><b>Sentinel</b></a></td>
+<td width="584">Geography, polity, maths, reasoning and static GK in one app</td>
 </tr>
 <tr>
 <td width="64" align="center"><a href="https://neeline.vercel.app"><img src="docs/logos/neeline.png" width="36" height="36" alt="NeeLine logo"></a></td>
