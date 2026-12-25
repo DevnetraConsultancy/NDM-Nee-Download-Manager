@@ -295,8 +295,6 @@ Download only what you have the right to download, and follow each site's terms.
 Bug reports, site fixes and translations are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 Security issues: please follow [SECURITY.md](SECURITY.md) instead of opening a public issue.
 
-If NDM saves you time, a star helps other people find it.
-
 ## Third-party software
 
 NDM bundles separate programs that keep their own licences: yt-dlp (Unlicense), FFmpeg
@@ -305,36 +303,97 @@ NDM bundles separate programs that keep their own licences: yt-dlp (Unlicense), 
 
 ## License
 
-Released under the **MIT License**.
+Released under the [MIT License](LICENSE).
 
-```
-MIT License
+## About
 
-Copyright (c) 2026 Devnetra Consultancy
+<table>
+  <tr>
+    <td width="170" align="center" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="docs/brand/devnetra-logo-white-text.svg">
+        <img src="docs/brand/devnetra-logo-dark-text.svg" alt="Devnetra Consultancy" width="140">
+      </picture>
+    </td>
+    <td valign="middle">
+      <strong>Devnetra Consultancy</strong> designs and builds thoughtful, privacy-first software.<br>
+      NDM answers a simple question: why should a good download manager cost money?<br><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/mail.svg"><img src="docs/icons/light/mail.svg" width="16" height="16" align="absmiddle" alt=""></picture> <a href="mailto:devnetraconsultancy@gmail.com">devnetraconsultancy@gmail.com</a> · support, feedback and partnerships
+    </td>
+  </tr>
+</table>
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+### More from Devnetra
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+<table>
+<tr><th colspan="3" align="left"><br>Browser Extensions</th></tr>
+<tr>
+<td width="64" align="center"><a href="https://github.com/DevnetraConsultancy/Kshan"><img src="docs/logos/kshan.png" width="36" height="36" alt="Kshan logo"></a></td>
+<td width="190"><a href="https://github.com/DevnetraConsultancy/Kshan"><b>Kshan</b></a></td>
+<td width="584">Screenshots of any area or a whole page, in one click</td>
+</tr>
+<tr>
+<td width="64" align="center"><a href="https://github.com/DevnetraConsultancy/Sutra-Fast-Bookmark-Manager"><img src="docs/logos/sutra.png" width="36" height="36" alt="Sutra logo"></a></td>
+<td width="190"><a href="https://github.com/DevnetraConsultancy/Sutra-Fast-Bookmark-Manager"><b>Sutra</b></a></td>
+<td width="584">A fast, private new tab with your bookmarks in groups</td>
+</tr>
+<tr>
+<td width="64" align="center"><a href="https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler"><img src="docs/logos/smriti.png" width="36" height="36" alt="Smriti logo"></a></td>
+<td width="190"><a href="https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler"><b>Smriti</b></a></td>
+<td width="584">A private form filler: one click fills the whole form</td>
+</tr>
+<tr><th colspan="3" align="left"><br>Learning and Exams</th></tr>
+<tr>
+<td width="64" align="center"><a href="https://devnetra-study.pages.dev/geography/"><img src="docs/logos/geoonline.png" width="36" height="36" alt="GeoOnline logo"></a></td>
+<td width="190"><a href="https://devnetra-study.pages.dev/geography/"><b>GeoOnline</b></a></td>
+<td width="584">A map atlas and quiz for UPSC</td>
+</tr>
+<tr>
+<td width="64" align="center"><a href="https://devnetra-study.pages.dev/polity"><img src="docs/logos/polity.png" width="36" height="36" alt="Polity Master logo"></a></td>
+<td width="190"><a href="https://devnetra-study.pages.dev/polity"><b>Polity&nbsp;Master</b></a></td>
+<td width="584">The whole Indian Polity syllabus, in Bengali</td>
+</tr>
+<tr>
+<td width="64" align="center"><a href="https://devnetra-study.pages.dev/math"><img src="docs/logos/math.png" width="36" height="36" alt="Math Champion logo"></a></td>
+<td width="190"><a href="https://devnetra-study.pages.dev/math"><b>Math&nbsp;Champion</b></a></td>
+<td width="584">Quantitative aptitude for SSC, with every step shown</td>
+</tr>
+<tr>
+<td width="64" align="center"><a href="https://devnetra-study.pages.dev/reasoning"><img src="docs/logos/reasoning.png" width="36" height="36" alt="Reasoning Master logo"></a></td>
+<td width="190"><a href="https://devnetra-study.pages.dev/reasoning"><b>Reasoning&nbsp;Master</b></a></td>
+<td width="584">Verbal and non-verbal reasoning, in Bengali</td>
+</tr>
+<tr>
+<td width="64" align="center"><a href="https://devnetra-study.pages.dev/static-gk"><img src="docs/logos/sgk.png" width="36" height="36" alt="Static GK logo"></a></td>
+<td width="190"><a href="https://devnetra-study.pages.dev/static-gk"><b>Static&nbsp;GK</b></a></td>
+<td width="584">Static GK to learn, revise and quiz, in Bengali</td>
+</tr>
+<tr>
+<td width="64" align="center"><a href="https://neeline.vercel.app"><img src="docs/logos/neeline.png" width="36" height="36" alt="NeeLine logo"></a></td>
+<td width="190"><a href="https://neeline.vercel.app"><b>NeeLine</b></a></td>
+<td width="584">All of history on one number line</td>
+</tr>
+<tr><th colspan="3" align="left"><br>Daily Life</th></tr>
+<tr>
+<td width="64" align="center"><a href="https://godwatch-theta.vercel.app"><img src="docs/logos/godwatch.png" width="36" height="36" alt="GodWatch logo"></a></td>
+<td width="190"><a href="https://godwatch-theta.vercel.app"><b>GodWatch</b></a></td>
+<td width="584">A daily habit tracker with streaks and analytics</td>
+</tr>
+<tr>
+<td width="64" align="center"><a href="https://familyvista.vercel.app"><img src="docs/logos/familyvista.png" width="36" height="36" alt="FamilyVista logo"></a></td>
+<td width="190"><a href="https://familyvista.vercel.app"><b>FamilyVista</b></a></td>
+<td width="584">Private family photo albums, shared by email</td>
+</tr>
+</table>
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
+See them all at [devnetra.vercel.app](https://devnetra.vercel.app).
 
 <div align="center">
 
-<img src="resources/icons/png/ndm_64.png" width="48" alt="NDM logo">
+<br>
 
-**Nee Download Manager** · © 2026 [Devnetra Consultancy](https://github.com/DevnetraConsultancy)
+If NDM saves you time, star the repository and tell a friend who still waits for downloads.
+
+<sub>Released under the <a href="LICENSE">MIT License</a> · © 2026 Devnetra Consultancy · Icons by <a href="https://lucide.dev">Lucide</a>, under the <a href="docs/icons/LICENSE.txt">ISC License</a></sub>
 
 </div>
