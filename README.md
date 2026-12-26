@@ -328,7 +328,7 @@ Released under the [MIT License](LICENSE).
     <td valign="middle">
       <strong>Devnetra Consultancy</strong> designs and builds thoughtful, privacy-first software.<br>
       NDM answers a simple question: why should a good download manager cost money?<br><br>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/mail.svg"><img src="docs/icons/light/mail.svg" width="16" height="16" align="absmiddle" alt=""></picture> <a href="mailto:devnetraconsultancy@gmail.com">devnetraconsultancy@gmail.com</a> · support, feedback and partnerships
+      <a href="https://devnetra.in/connect?product=NDM"><img src="docs/connect.svg" alt="Connect With Us" height="52"></a>
     </td>
   </tr>
 </table>
@@ -359,8 +359,8 @@ Released under the [MIT License](LICENSE).
 </tr>
 <tr><th colspan="3" align="left"><br>Learning and Exams</th></tr>
 <tr>
-<td width="64" align="center"><a href="https://devnetra-study.pages.dev/"><img src="docs/logos/sentinel.png" width="36" height="36" alt="Sentinel logo"></a></td>
-<td width="190"><a href="https://devnetra-study.pages.dev/"><b>Sentinel</b></a></td>
+<td width="64" align="center"><a href="https://devnetra.in/sentinel"><img src="docs/logos/sentinel.png" width="36" height="36" alt="Sentinel logo"></a></td>
+<td width="190"><a href="https://devnetra.in/sentinel"><b>Sentinel</b></a></td>
 <td width="584">Geography, polity, maths, reasoning and static GK in one app</td>
 </tr>
 <tr>
@@ -381,7 +381,7 @@ Released under the [MIT License](LICENSE).
 </tr>
 </table>
 
-See them all at [devnetra.vercel.app](https://devnetra.vercel.app).
+See them all at [devnetra.in/products](https://devnetra.in/products).
 
 <div align="center">
 

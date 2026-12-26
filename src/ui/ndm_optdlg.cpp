@@ -454,7 +454,7 @@ namespace
             c->hNTray     = MakeBtn(h, IDC_NTRAY, L"Tray notification when a download finishes", GLY_NONE, true);
             c->hNSound    = MakeBtn(h, IDC_NSOUND, L"Play a sound when a download finishes", GLY_NONE, true);
             c->hNotices   = MakeBtn(h, IDC_NOTICES, L"Third-party notices");
-            c->hMail      = MakeBtn(h, IDC_MAIL, NDM_CONTACT_EMAIL);
+            c->hMail      = MakeBtn(h, IDC_MAIL, L"Connect With Us");
             c->hCancel    = MakeBtn(h, IDC_CANCEL_BTN, L"Cancel");
             c->hSave      = MakeBtn(h, IDC_SAVE, L"Save");
             // captions are painted by the window: name the controls for screen readers
@@ -526,7 +526,7 @@ namespace
             case IDC_CONN_PLUS:   Step(c, c->hConn, +1, 1, 32); return 0;
             case IDC_MONITOR:     InvalidateRect(h, nullptr, FALSE); return 0;
             case IDC_MAIL:
-                ShellExecuteW(h, L"open", L"mailto:" NDM_CONTACT_EMAIL, nullptr, nullptr, SW_SHOWNORMAL);
+                ShellExecuteW(h, L"open", NDM_CONTACT_URL, nullptr, nullptr, SW_SHOWNORMAL);
                 return 0;
             case IDC_NOTICES:
             {

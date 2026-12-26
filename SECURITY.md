@@ -8,7 +8,7 @@ Only the latest release receives security fixes.
 
 Please do not open a public issue. Report privately through
 [GitHub security advisories](https://github.com/DevnetraConsultancy/NDM-Nee-Download-Manager/security/advisories/new)
-or by email to devnetraconsultancy@gmail.com.
+or with our [private contact form](https://devnetra.in/connect?product=NDM).
 
 Include the version, a description, and steps or a proof of concept. You will get an
 answer within a few days, and credit in the release notes if you want it.

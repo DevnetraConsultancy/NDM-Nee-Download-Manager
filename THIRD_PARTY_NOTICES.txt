@@ -35,7 +35,7 @@ Source  : FFmpeg source at the exact commit of this build:
           https://github.com/BtbN/FFmpeg-Builds/releases
 FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project.
 Devnetra Consultancy will also provide the corresponding source on request
-(devnetraconsultancy@gmail.com) for at least three years from distribution.
+(https://devnetra.in/connect?product=NDM) for at least three years from distribution.
 
 -------------------------------------------------------------------------------
 aria2  (tools\aria2c.exe)
@@ -47,7 +47,7 @@ Project : https://aria2.github.io/
 Source  : https://github.com/aria2/aria2/releases (the source tarball of the
           release matching the bundled aria2c.exe version)
 Devnetra Consultancy will also provide the corresponding source on request
-(devnetraconsultancy@gmail.com) for at least three years from distribution.
+(https://devnetra.in/connect?product=NDM) for at least three years from distribution.
 
 -------------------------------------------------------------------------------
 Deno  (tools\deno.exe, if bundled)
