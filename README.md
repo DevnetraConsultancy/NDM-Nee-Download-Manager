@@ -10,11 +10,11 @@
 [![Downloads](https://img.shields.io/github/downloads/DevnetraConsultancy/NDM-Nee-Download-Manager/total?color=E8B640&style=flat-square)](https://github.com/DevnetraConsultancy/NDM-Nee-Download-Manager/releases)
 [![Build](https://img.shields.io/github/actions/workflow/status/DevnetraConsultancy/NDM-Nee-Download-Manager/ci.yml?branch=main&label=build%20%26%20tests&style=flat-square)](https://github.com/DevnetraConsultancy/NDM-Nee-Download-Manager/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3FB950?style=flat-square)](LICENSE)
-[![Platform](https://img.shields.io/badge/Windows%2010%20%7C%2011-x64-0078D4?style=flat-square&logo=windows&logoColor=white)](#install)
-[![C++17](https://img.shields.io/badge/C%2B%2B17-Win32%20native-00599C?style=flat-square&logo=cplusplus&logoColor=white)](#build-from-source)
+[![Platform](https://img.shields.io/badge/Windows%2010%20%7C%2011-x64-0078D4?style=flat-square&logo=windows&logoColor=white)](#-install)
+[![C++17](https://img.shields.io/badge/C%2B%2B17-Win32%20native-00599C?style=flat-square&logo=cplusplus&logoColor=white)](#-build-from-source)
 [![Stars](https://img.shields.io/github/stars/DevnetraConsultancy/NDM-Nee-Download-Manager?style=flat-square&color=E8B640)](https://github.com/DevnetraConsultancy/NDM-Nee-Download-Manager/stargazers)
 
-<sub>[Features](#features) &nbsp;·&nbsp; [Screenshots](#screenshots) &nbsp;·&nbsp; [Compared with IDM](#compared-with-idm) &nbsp;·&nbsp; [Install](#install) &nbsp;·&nbsp; [Build](#build-from-source) &nbsp;·&nbsp; [FAQ](#faq)</sub>
+<sub>[Features](#-features) &nbsp;·&nbsp; [Screenshots](#-screenshots) &nbsp;·&nbsp; [Compared with IDM](#-compared-with-idm) &nbsp;·&nbsp; [Install](#-install) &nbsp;·&nbsp; [Build](#-build-from-source) &nbsp;·&nbsp; [FAQ](#-faq)</sub>
 
 <br>
 
@@ -22,7 +22,7 @@
 
 </div>
 
-## Why NDM
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/gauge.svg"><img src="docs/icons/light/gauge.svg" width="20" height="20" align="absmiddle" alt=""></picture> Why NDM
 
 NDM does what a premium download manager does — splits every download over many
 connections, catches downloads from your browser, puts a small download button on
@@ -34,7 +34,7 @@ Everything NDM shows is real. The quality list comes from the site itself, the a
 list shows the actual codec and bitrate of each track, sizes marked `~` are estimates
 and unknown sizes stay blank. Nothing is invented to look good.
 
-## Features
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/list-checks.svg"><img src="docs/icons/light/list-checks.svg" width="20" height="20" align="absmiddle" alt=""></picture> Features
 
 <img src="docs/images/features.png" alt="Features: fast safe downloads, video audio photos, browser integration, full control, real scheduler, torrents built in" width="100%">
 
@@ -45,7 +45,7 @@ and unknown sizes stay blank. Nothing is invented to look good.
 <tr>
 <td width="50%" valign="top">
 
-### <img src="docs/icons/zap.svg" width="20" align="top"> Fast, safe downloads
+### <img src="docs/icons/zap.svg" width="20" align="top"> Fast, Safe Downloads
 - Up to 32 connections per file (8 by default) with **dynamic segmentation** (idle connections take over the slowest part)
 - Pause / resume, resume after restart, **resume after a power cut** (parts are flushed before progress is saved)
 - **Refresh download address** — paste a new link for an expired one and continue where you stopped
@@ -56,7 +56,7 @@ and unknown sizes stay blank. Nothing is invented to look good.
 </td>
 <td width="50%" valign="top">
 
-### <img src="docs/icons/video.svg" width="20" align="top"> Video, audio and photos
+### <img src="docs/icons/video.svg" width="20" align="top"> Video, Audio and Photos
 - A small download button in the corner of videos on **YouTube, X, Instagram, Facebook, Reddit, TikTok** and most other sites
 - **Best** quality first (up to 4K / 8K), then every resolution — video and audio merged into one file
 - **Real audio list**: *Best Audio (Opus 160 kbps)*, the site's other tracks, and honest MP3 conversions marked *(converted)*
@@ -68,7 +68,7 @@ and unknown sizes stay blank. Nothing is invented to look good.
 <tr>
 <td valign="top">
 
-### <img src="docs/icons/globe.svg" width="20" align="top"> Browser integration
+### <img src="docs/icons/globe.svg" width="20" align="top"> Browser Integration
 - Chrome, Edge and Firefox extension: downloads are handed to NDM with cookies and referrer, so signed-in downloads work
 - *Download with NDM* and *Download all links* in the right-click menu
 - Leaves the browser alone when NDM is closed, for form (POST) results and in private windows
@@ -97,7 +97,7 @@ and unknown sizes stay blank. Nothing is invented to look good.
 </td>
 <td valign="top">
 
-### <img src="docs/icons/shield.svg" width="20" align="top"> Privacy and security
+### <img src="docs/icons/shield.svg" width="20" align="top"> Privacy and Security
 - No telemetry, no ads, no account
 - Mark-of-the-Web on every file, so Windows SmartScreen checks downloads
 - Cookies stored encrypted with Windows DPAPI; the browser bridge is a per-user pipe locked to your account
@@ -109,7 +109,7 @@ and unknown sizes stay blank. Nothing is invented to look good.
 
 </details>
 
-## Screenshots
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/images.svg"><img src="docs/icons/light/images.svg" width="20" height="20" align="absmiddle" alt=""></picture> Screenshots
 
 > Site content behind NDM's controls is blurred on purpose. The red numbers point at NDM's own controls.
 
@@ -137,7 +137,7 @@ and unknown sizes stay blank. Nothing is invented to look good.
 </tr>
 </table>
 
-## Compared with IDM
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/scale.svg"><img src="docs/icons/light/scale.svg" width="20" height="20" align="absmiddle" alt=""></picture> Compared with IDM
 
 Internet Download Manager is the best-known download manager on Windows. Here is a
 factual, feature-by-feature comparison. If you spot an error, please open an issue.
@@ -174,7 +174,7 @@ factual, feature-by-feature comparison. If you spot an error, please open an iss
 project and is not affiliated with, endorsed by or derived from Tonec Inc. or IDM.
 Comparison made in November 2026 from public information; corrections are welcome.</sub>
 
-## Pros and cons
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/thumbs-up.svg"><img src="docs/icons/light/thumbs-up.svg" width="20" height="20" align="absmiddle" alt=""></picture> Pros and Cons
 
 <table>
 <tr>
@@ -202,13 +202,13 @@ Comparison made in November 2026 from public information; corrections are welcom
 </tr>
 </table>
 
-## Install
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/download.svg"><img src="docs/icons/light/download.svg" width="20" height="20" align="absmiddle" alt=""></picture> Install
 
 1. Download **`NDM-1.0.6-x64-Setup.exe`** from the [latest release](https://github.com/DevnetraConsultancy/NDM-Nee-Download-Manager/releases/latest) and run it. It installs offline to `C:\Program Files\Devnetra\NDM` and shows up in *Apps & features* (also in tools such as Revo Uninstaller).
    SmartScreen may say *Windows protected your PC* because the installer is not signed yet: choose **More info → Run anyway**. You can check the file against the SHA-256 on the release page.
 2. On first start NDM asks whether to start with Windows and to capture browser downloads.
 
-### Verify your download
+### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/badge-check.svg"><img src="docs/icons/light/badge-check.svg" width="20" height="20" align="absmiddle" alt=""></picture> Verify Your Download
 
 | File | SHA-256 |
 | --- | --- |
@@ -218,18 +218,18 @@ Comparison made in November 2026 from public information; corrections are welcom
 Get-FileHash .\NDM-1.0.6-x64-Setup.exe
 ```
 
-### Add the browser extension
+### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/puzzle.svg"><img src="docs/icons/light/puzzle.svg" width="20" height="20" align="absmiddle" alt=""></picture> Add the Browser Extension
 
 | Browser | Steps |
 |---|---|
 | Chrome / Edge | Open `chrome://extensions` (or `edge://extensions`), turn on **Developer mode**, then drag `C:\Program Files\Devnetra\NDM\ext\chrome` onto the page (or **Load unpacked**). |
 | Firefox | `about:debugging` → **This Firefox** → **Load Temporary Add-on** → `C:\Program Files\Devnetra\NDM\ext\firefox\manifest.json`. Firefox removes temporary add-ons when it closes; load it again after a restart. |
 
-### Uninstall
+### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/trash-2.svg"><img src="docs/icons/light/trash-2.svg" width="20" height="20" align="absmiddle" alt=""></picture> Uninstall
 
 *Apps & features* → NDM → Uninstall. You are asked whether to remove your download list and settings too; downloaded files are never touched. Silent uninstall: `Uninstall.exe /S` (add `/removedata` to remove settings as well).
 
-## Build from source
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/hammer.svg"><img src="docs/icons/light/hammer.svg" width="20" height="20" align="absmiddle" alt=""></picture> Build from Source
 
 Requirements: Visual Studio 2022 Build Tools (C++ x64), CMake 3.20+, Ninja, PowerShell 5.1, Python 3 and Node.js for the tests.
 
@@ -247,7 +247,7 @@ tools\dev_build.bat build_dev
 
 Set `NDM_SIGN_CERT` (and optionally `NDM_SIGN_TIMESTAMP`) to code-sign the installer.
 
-### Tests
+### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/flask-conical.svg"><img src="docs/icons/light/flask-conical.svg" width="20" height="20" align="absmiddle" alt=""></picture> Tests
 
 More than 450 automated checks run on every push ([CI](.github/workflows/ci.yml)); see [`tests/README.md`](tests/README.md).
 
@@ -258,7 +258,7 @@ More than 450 automated checks run on every push ([CI](.github/workflows/ci.yml)
 | Extension | Capture rules, cookies (SameSite), media button, quality and audio lists, Chrome and Firefox copies |
 | UI logic, uninstaller, loopback server | Dialog rules, settings round-trips, safe data removal, playlist server |
 
-## How it works
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/workflow.svg"><img src="docs/icons/light/workflow.svg" width="20" height="20" align="absmiddle" alt=""></picture> How It Works
 
 <img src="docs/images/arch.png" alt="Browser extension talks to NDMMsgHost.exe over native messaging, which talks to NDMan.exe over a per-user pipe; NDMan runs the WinHTTP engine, yt-dlp + FFmpeg and aria2" width="100%">
 
@@ -278,7 +278,7 @@ src/
   uninstaller/ Uninstall.exe
 ```
 
-## FAQ
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/circle-question-mark.svg"><img src="docs/icons/light/circle-question-mark.svg" width="20" height="20" align="absmiddle" alt=""></picture> FAQ
 
 <details><summary><b>Is NDM really free? What is the catch?</b></summary>
 
@@ -300,22 +300,22 @@ Every site supported by [yt-dlp](https://github.com/yt-dlp/yt-dlp) (well over a 
 Download only what you have the right to download, and follow each site's terms. NDM is a tool; you are responsible for how you use it.
 </details>
 
-## Contributing
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/git-pull-request.svg"><img src="docs/icons/light/git-pull-request.svg" width="20" height="20" align="absmiddle" alt=""></picture> Contributing
 
 Bug reports, site fixes and translations are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 Security issues: please follow [SECURITY.md](SECURITY.md) instead of opening a public issue.
 
-## Third-party software
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/package.svg"><img src="docs/icons/light/package.svg" width="20" height="20" align="absmiddle" alt=""></picture> Third-party Software
 
 NDM bundles separate programs that keep their own licences: yt-dlp (Unlicense), FFmpeg
 (LGPL v3 build), aria2 (GPL-2.0), Deno (MIT). Details and source offers are in
 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). README icons are from [Lucide](https://lucide.dev) (ISC).
 
-## License
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/file-text.svg"><img src="docs/icons/light/file-text.svg" width="20" height="20" align="absmiddle" alt=""></picture> License
 
 Released under the [MIT License](LICENSE).
 
-## About
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/building-2.svg"><img src="docs/icons/light/building-2.svg" width="20" height="20" align="absmiddle" alt=""></picture> About
 
 <table>
   <tr>
@@ -327,13 +327,12 @@ Released under the [MIT License](LICENSE).
     </td>
     <td valign="middle">
       <strong>Devnetra Consultancy</strong> designs and builds thoughtful, privacy-first software.<br>
-      NDM answers a simple question: why should a good download manager cost money?<br><br>
-      <a href="https://devnetra.in/connect?product=NDM"><img src="docs/connect.svg" alt="Connect With Us" height="52"></a>
+      NDM answers a simple question: why should a good download manager cost money?
     </td>
   </tr>
 </table>
 
-### More from Devnetra
+### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/layout-grid.svg"><img src="docs/icons/light/layout-grid.svg" width="20" height="20" align="absmiddle" alt=""></picture> More from Devnetra
 
 <table>
 <tr><th colspan="3" align="left"><br>Web Apps</th></tr>
@@ -392,6 +391,10 @@ See them all at [devnetra.in/products](https://devnetra.in/products).
 <br>
 
 If NDM saves you time, star the repository and tell a friend who still waits for downloads.
+
+<a href="https://devnetra.in/connect?product=NDM"><img src="docs/connect.svg" alt="Connect with Us" height="52"></a>
+
+<br><br>
 
 <sub>Released under the <a href="LICENSE">MIT License</a> · © 2026 Devnetra Consultancy · Icons by <a href="https://lucide.dev">Lucide</a>, under the <a href="docs/icons/LICENSE.txt">ISC License</a></sub>
 
