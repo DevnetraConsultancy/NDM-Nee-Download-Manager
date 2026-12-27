@@ -352,8 +352,8 @@ Released under the [MIT License](LICENSE).
 <td width="584">A daily habit tracker with streaks and analytics</td>
 </tr>
 <tr>
-<td width="64" align="center"><a href="https://devnetra.in/products/familyvista"><img src="docs/logos/familyvista.png" width="36" height="36" alt="FamilyVista logo"></a></td>
-<td width="190"><a href="https://devnetra.in/products/familyvista"><b>FamilyVista</b></a></td>
+<td width="64" align="center"><a href="https://devnetra.in/products/familyvista"><img src="docs/logos/familyvista.png" width="36" height="36" alt="Memory logo"></a></td>
+<td width="190"><a href="https://devnetra.in/products/familyvista"><b>Memory</b></a></td>
 <td width="584">Private family photo albums, shared by email</td>
 </tr>
 <tr>
